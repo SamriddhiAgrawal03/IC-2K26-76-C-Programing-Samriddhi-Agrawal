@@ -1,0 +1,26 @@
+#include <stdio.h>
+
+int main() {
+    printf("samriddhi agrawal solving for signed integer\n");
+    signed int positiveNum = 45;
+    signed int negativeNum = -120;
+    signed int zeroVal = 0;
+
+    
+    signed char smallNeg = -50;
+
+    
+    signed short shortVal = -32000;
+    signed long longVal = -1000000L;
+
+   
+    printf("Signed int (positive): %d\n", positiveNum);
+    printf("Signed int (negative): %d\n", negativeNum);
+    printf("Signed int (zero):     %d\n", zeroVal);
+    printf("Signed char (as int):  %hhd\n", smallNeg);
+    printf("Signed short:          %hd\n", shortVal);
+    printf("Signed long:           %ld\n", longVal);
+
+    return 0;
+}
+

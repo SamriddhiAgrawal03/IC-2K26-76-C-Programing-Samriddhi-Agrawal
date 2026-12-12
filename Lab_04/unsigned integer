@@ -1,0 +1,20 @@
+#include <stdio.h>
+
+int main() {
+    printf("samriddhi agrawal solving for unsigned integer\n");
+    unsigned int age = 25;
+    printf("Unsigned int: %u\n", age);
+
+   
+    unsigned char small_num = 250;          
+    unsigned long big_num = 4000000000UL;   
+
+    printf("Unsigned char: %hhu\n", small_num);
+    printf("Unsigned long: %lu\n", big_num);
+
+   
+    unsigned int negative_test = -5;
+    printf("Assigning -5 to unsigned int gives: %u\n", negative_test);
+
+    return 0;
+}
